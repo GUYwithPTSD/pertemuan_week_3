@@ -1,5 +1,7 @@
-import 'package:pertemuan_week_3/pertemuan_week_3.dart' as pertemuan_week_3;
+void main() {
+  var angka = {1, 2, 3};
+  print(angka);
 
-void main(List<String> arguments) {
-  print('Hello world: ${pertemuan_week_3.calculate()}!');
+  angka.add(4);
+  angka.add(5);
 }
